@@ -1,3 +1,17 @@
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,55:1D4ED8,100:06B6D4&height=145&section=header&text=Registration%20Form&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Registration Form banner" />
+
+  <img src="https://img.shields.io/badge/Python-Project-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python project" />
+  <img src="https://img.shields.io/badge/Level-BEGINNER-0891B2?style=flat-square" alt="BEGINNER level" />
+  <img src="https://img.shields.io/badge/Docs-English%20%2B%20Persian-7C3AED?style=flat-square" alt="Bilingual documentation" />
+
+  <p><a href="../../../">← Repository home</a></p>
+
+</div>
+
+---
+
 # Registration Form | فرم ثبت‌نام
 
 A simple graphical registration form built with Python and Tkinter. The user enters personal and account details, then clicks the registration button to see a confirmation dialog.
