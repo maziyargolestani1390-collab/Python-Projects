@@ -1,131 +1,144 @@
-# Python Projects
+<!-- ===================== HERO ===================== -->
 
-<p align="center">
-  <strong>A growing portfolio of practical Python projects.</strong><br>
-  مجموعه‌ای رو‌به‌رشد از پروژه‌های کاربردی پایتون
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/maziyargolestani1390-collab/Python-Projects"><img alt="Repository" src="https://img.shields.io/badge/Repository-Python--Projects-3776AB?style=for-the-badge&logo=github&logoColor=white"></a>
-  <img alt="Language" src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge">
-  <img alt="Status" src="https://img.shields.io/badge/Status-Actively%20Growing-blueviolet?style=for-the-badge">
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1D4ED8,100:06B6D4&height=220&section=header&text=PYTHON%20PROJECTS&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20ideas%20with%20Python&descAlignY=60&descSize=18" width="100%" alt="Python Projects banner" />
 
-<p align="center">
-  <a href="#فارسی">فارسی</a> · <a href="#english">English</a> ·
-  <a href="CONTRIBUTING.md">Contributing</a> ·
-  <a href="SECURITY.md">Security</a>
-</p>
+  <h3>⚡ A growing collection of Python projects, experiments, and practical applications.</h3>
+  <p>مجموعه‌ای از پروژه‌ها و تجربه‌های برنامه‌نویسی با پایتون؛ از اولین قدم‌ها تا ساخت ابزارهای کاربردی.</p>
+
+  <p>
+    <a href="https://github.com/maziyargolestani1390-collab/Python-Projects"><img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="GitHub repository"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
+    <img src="https://img.shields.io/badge/Focus-Learning%20by%20Building-0891B2?style=for-the-badge" alt="Learning by building">
+    <img src="https://img.shields.io/badge/Status-Evolving-7C3AED?style=for-the-badge" alt="Evolving">
+  </p>
+
+  <p>
+    <a href="#-project-map">Explore projects</a> ·
+    <a href="#-quick-start">Quick start</a> ·
+    <a href="#-standards">Standards</a> ·
+    <a href="#-فارسی">فارسی</a>
+  </p>
+
+</div>
 
 ---
 
-## فارسی
+## ✨ What you'll find here
 
-### درباره‌ی مخزن
+This repository is my hands-on Python workspace: a place to practice fundamentals, explore different areas of software development, and turn ideas into working projects.
 
-این مخزن، فضای منظم و در حال توسعه‌ی پروژه‌های Python است؛ از تمرین‌های مقدماتی و برنامه‌های دسکتاپ تا ابزارهای کاربردی و پروژه‌های پیشرفته. هدف، ثبت مسیر یادگیری، ساخت نمونه‌کارهای واقعی و ارائه‌ی کدی خوانا، قابل اجرا و مستند است.
+| 🧩 Learn | 🛠️ Build | 📈 Improve |
+|:--:|:--:|:--:|
+| Core Python concepts | Small tools and applications | Code quality and structure |
+| OOP and algorithms | Desktop and web projects | Documentation and testing |
+| Problem solving | Games and experiments | Maintainable solutions |
 
-### فهرست پروژه‌ها
+## 🗺️ Project map
 
-| دسته | موضوع | پروژه‌های موجود |
-|---|---|---|
-| [01 · Beginner](01_Beginner/) | مبانی پایتون و پروژه‌های شروع | ماشین‌حساب Tkinter، کارت بازیکن فوتبال، کارت محصول/دوره، کارت پروفایل، فرم ثبت‌نام، دفترچه تلفن NOVA، سنگ‌کاغذقیچی، دوز |
-| [02 · Intermediate](02_Intermediate/) | پروژه‌های میان‌رده و کاربردی | Knowledge Vault، COSTPRO، SKYBOUND |
-| [03 · Advanced](03_Advanced/) | معماری و پروژه‌های پیشرفته | در انتظار پروژه‌های جدید |
-| [04 · OOP](04_OOP/) | برنامه‌نویسی شی‌گرا | در انتظار پروژه‌های جدید |
-| [05 · Algorithms](05_Algorithms/) | الگوریتم‌ها و ساختمان داده | در انتظار پروژه‌های جدید |
-| [06 · Games](06_Games/) | بازی‌ها و تجربه‌های تعاملی | در انتظار پروژه‌های جدید |
-| [07 · Desktop Applications](07_Desktop_Applications/) | نرم‌افزارهای دسکتاپ | در انتظار پروژه‌های جدید |
-| [08 · Web Development](08_Web_Development/) | وب، API و سرویس‌ها | در انتظار پروژه‌های جدید |
-| [09 · Data Analysis](09_Data_Analysis/) | تحلیل داده و مصورسازی | در انتظار پروژه‌های جدید |
+> Browse by topic. Each folder contains its own projects and, where available, setup instructions.
 
-> برای جزئیات، پیش‌نیازها و روش اجرای هر پروژه، README داخل پوشه‌ی همان پروژه را ببینید.
+| # | Area | What's inside |
+|:--:|---|---|
+| 01 | [Beginner](01_Beginner/) | Python fundamentals, GUI basics, forms, mini-games and starter apps |
+| 02 | [Intermediate](02_Intermediate/) | Practical applications including Knowledge Vault, COSTPRO and SKYBOUND |
+| 03 | [Advanced](03_Advanced/) | A home for larger and more advanced Python projects |
+| 04 | [OOP](04_OOP/) | Object-oriented programming and design |
+| 05 | [Algorithms](05_Algorithms/) | Algorithms, problem solving and data structures |
+| 06 | [Games](06_Games/) | Games and interactive experiments |
+| 07 | [Desktop Apps](07_Desktop_Applications/) | Desktop interfaces and utilities |
+| 08 | [Web Development](08_Web_Development/) | Web applications, APIs and services |
+| 09 | [Data Analysis](09_Data_Analysis/) | Data exploration and visualization |
 
-### شروع سریع
+### ⭐ Featured work
 
-پیش‌نیاز: نصب Python 3.10 یا جدیدتر (نسخه‌ی موردنیاز هر پروژه ممکن است متفاوت باشد).
+- **Knowledge Vault** — a knowledge-management project.
+- **COSTPRO** — a practical cost-related application.
+- **SKYBOUND** — an application in the intermediate collection.
+- **NOVA Phonebook** — a beginner-friendly phonebook project.
+- **Tkinter Calculator** — a graphical calculator built with Python.
+
+*Open each project folder for its implementation and available documentation.*
+
+## 🚀 Quick start
+
+You'll need Git and Python 3.10+ (individual projects may have their own requirements).
 
 ```bash
 git clone https://github.com/maziyargolestani1390-collab/Python-Projects.git
 cd Python-Projects
 ```
 
-سپس وارد پوشه‌ی پروژه‌ی موردنظر شوید و دستورهای نصب و اجرا را از README آن دنبال کنید. وابستگی‌ها ممکن است بین پروژه‌ها متفاوت باشند؛ فایل‌های راهنمای هر پروژه مرجع اصلی هستند.
+Then open the folder you want to explore and follow that project's README. Install only the dependencies required by that project.
 
-### استانداردهای کیفیت
+## 🧰 Tech & topics
 
-- ساختار مستقل و نام‌گذاری روشن برای هر پروژه
-- راهنمای فارسی و انگلیسی تا حد امکان
-- توضیح پیش‌نیازها، نصب، اجرا و نمونه‌ی استفاده
-- کدنویسی خوانا و رعایت اصول PEP 8 در پروژه‌های جدید
-- عدم ثبت رمز عبور، کلید API، فایل محیط مجازی و اطلاعات محرمانه
-- تست و مدیریت خطا متناسب با ماهیت هر پروژه
+<div align="center">
 
-### مشارکت
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,css&theme=dark" alt="Python, Git, GitHub, VS Code, HTML and CSS" />
 
-ایده، پیشنهاد و مشارکت سازنده ارزشمند است. پیش از ارسال تغییرات، راهنمای [مشارکت](CONTRIBUTING.md) را مطالعه کنید. برای گزارش مشکل یا پیشنهاد قابلیت نیز می‌توانید از [GitHub Issues](https://github.com/maziyargolestani1390-collab/Python-Projects/issues) استفاده کنید.
+</div>
 
----
+<p align="center">
+  <sub>Technologies shown are areas represented in the repository or development workflow; individual projects may use different stacks.</sub>
+</p>
 
-## English
+## 📐 Project standards
 
-### About
+- Each project should be easy to locate and understand.
+- Include a README with purpose, requirements, installation and usage.
+- Keep code readable and follow sensible Python conventions.
+- Add examples, screenshots or tests when they improve understanding.
+- Never commit passwords, API keys, tokens, or private information.
 
-This repository is a structured, continuously growing portfolio of Python projects—from beginner exercises and desktop apps to practical tools and more advanced work. It documents a learning journey while aiming to keep every project readable, runnable, and properly explained.
+## 🤝 Contributing
 
-### Project directory
+Suggestions and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing substantial changes, or open an [issue](https://github.com/maziyargolestani1390-collab/Python-Projects/issues).
 
-| Category | Focus | Current projects |
-|---|---|---|
-| [01 · Beginner](01_Beginner/) | Python fundamentals and starter projects | Tkinter Calculator, Football Player Card, Product/Course Card, Personal Profile Card, Registration Form, NOVA Phonebook, Rock Paper Scissors, Tic Tac Toe |
-| [02 · Intermediate](02_Intermediate/) | Practical intermediate applications | Knowledge Vault, COSTPRO, SKYBOUND |
-| [03 · Advanced](03_Advanced/) | Advanced applications and architecture | Open for future projects |
-| [04 · OOP](04_OOP/) | Object-oriented programming | Open for future projects |
-| [05 · Algorithms](05_Algorithms/) | Algorithms and data structures | Open for future projects |
-| [06 · Games](06_Games/) | Games and interactive experiences | Open for future projects |
-| [07 · Desktop Applications](07_Desktop_Applications/) | Desktop software | Open for future projects |
-| [08 · Web Development](08_Web_Development/) | Web apps, APIs, and services | Open for future projects |
-| [09 · Data Analysis](09_Data_Analysis/) | Data analysis and visualization | Open for future projects |
+## 📚 Repository guides
 
-See each project's own README for its requirements, setup, and usage instructions.
-
-### Quick start
-
-Prerequisite: Python 3.10 or newer. Individual projects may require a different version.
-
-```bash
-git clone https://github.com/maziyargolestani1390-collab/Python-Projects.git
-cd Python-Projects
-```
-
-Open a project directory and follow its README. Dependencies can differ between projects, so each project guide is the source of truth.
-
-### Quality principles
-
-- A clear, self-contained directory for every project
-- Persian and English documentation where practical
-- Explicit prerequisites, setup, usage, and examples
-- Readable code and PEP 8 conventions for new work
-- No committed credentials, API keys, virtual environments, or private data
-- Appropriate tests and error handling
-
-### Contributing
-
-Contributions, ideas, and constructive feedback are welcome. Please read the [contribution guide](CONTRIBUTING.md) before submitting changes. Use [GitHub Issues](https://github.com/maziyargolestani1390-collab/Python-Projects/issues) for bug reports and feature ideas.
-
----
-
-## Repository resources
-
-| Resource | Description |
+| Guide | Purpose |
 |---|---|
-| [Contribution guide](CONTRIBUTING.md) | How to propose and submit improvements |
-| [Project template](docs/PROJECT_TEMPLATE.md) | Consistent structure for new projects |
-| [Security policy](SECURITY.md) | Responsible vulnerability reporting |
-| [MIT License](LICENSE) | Usage and distribution terms |
-| [Quality workflow](.github/workflows/quality.yml) | Automated Python syntax validation |
+| [Project template](docs/PROJECT_TEMPLATE.md) | A consistent starting point for new projects |
+| [Contribution guide](CONTRIBUTING.md) | How to suggest and submit changes |
+| [Security policy](SECURITY.md) | Responsible security reporting |
+| [License](LICENSE) | Usage and distribution terms |
+| [Quality workflow](.github/workflows/quality.yml) | Automated Python syntax checks |
 
-<p align="center">
-  <sub>Built with Python · Documented with care · Improved one project at a time</sub>
-</p>
+---
+
+## 🇮🇷 فارسی
+
+### درباره‌ی این مخزن
+
+این مخزن ویترین مسیر یادگیری و ساخت پروژه با Python است؛ از تمرین‌های پایه و رابط گرافیکی تا ابزارهای کاربردی و ایده‌های پیشرفته‌تر. هدف فقط جمع‌کردن کدها نیست؛ هر پروژه فرصتی برای تمرین حل مسئله، طراحی بهتر و تبدیل ایده به یک برنامه‌ی قابل اجراست.
+
+### از کجا شروع کنم؟
+
+1. از پوشه‌ی [پروژه‌های مقدماتی](01_Beginner/) شروع کنید.
+2. برای برنامه‌های کاربردی‌تر، سری به [پروژه‌های میان‌رده](02_Intermediate/) بزنید.
+3. پوشه‌های موضوعی دیگر را برای الگوریتم، بازی، دسکتاپ، وب و تحلیل داده بررسی کنید.
+4. برای نصب و اجرای هر پروژه، README همان پوشه را بخوانید.
+
+### اصول توسعه
+
+- کد خوانا و ساختار پوشه‌بندی روشن
+- راهنمای اجرا و پیش‌نیازهای مشخص
+- استفاده از نام‌گذاری معنادار و اصول متداول Python
+- افزودن تست، مثال و تصویر در صورت نیاز
+- نگهداری امن اطلاعات محرمانه و کلیدهای دسترسی
+
+### ارتباط و مشارکت
+
+از پیشنهادها و بازخوردهای سازنده استقبال می‌کنم. برای گزارش مشکل یا ارائه‌ی ایده‌ی جدید از [بخش Issues](https://github.com/maziyargolestani1390-collab/Python-Projects/issues) استفاده کنید.
+
+---
+
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" width="100%" alt="Footer banner" />
+
+  **Made with Python · Driven by curiosity · Improved with every commit**
+
+</div>
