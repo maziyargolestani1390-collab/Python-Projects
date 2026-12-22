@@ -79,6 +79,7 @@ def calculate():
 
 
 def main():
+    global entry
     root = tk.Tk()
     root.title("Calculator")
     root.geometry("300x400")
