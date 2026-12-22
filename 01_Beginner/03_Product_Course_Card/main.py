@@ -5,7 +5,7 @@ from tkinter import messagebox
 def buy_course():
     messagebox.showinfo(
         "خرید دوره",
-        "درخواست خرید شما با موفقیت ثبت شد."
+        "این فقط یک دمو است؛ درگاه پرداخت یا ثبت سفارش واقعی متصل نیست."
     )
 
 
