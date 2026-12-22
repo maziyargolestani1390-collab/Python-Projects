@@ -997,7 +997,8 @@ class PhoneBookApp:
         )
     def render_cards(self):
         for widget in self.cards.winfo_children():
-            widget.destroy()        if not self.contacts:
+            widget.destroy()
+        if not self.contacts:
             self.render_empty_state()
             return
         for index, contact in enumerate(
