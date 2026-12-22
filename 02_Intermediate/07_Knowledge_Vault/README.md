@@ -1,3 +1,17 @@
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0F172A,55:1D4ED8,100:06B6D4&height=145&section=header&text=Knowledge%20Vault%204.0%20Pro&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Knowledge Vault 4.0 Pro banner" />
+
+  <img src="https://img.shields.io/badge/Python-Project-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python project" />
+  <img src="https://img.shields.io/badge/Level-INTERMEDIATE-0891B2?style=flat-square" alt="INTERMEDIATE level" />
+  <img src="https://img.shields.io/badge/Docs-English%20%2B%20Persian-7C3AED?style=flat-square" alt="Bilingual documentation" />
+
+  <p><a href="../../../">← Repository home</a></p>
+
+</div>
+
+---
+
 # KNOWLEDGE VAULT 4.0 PRO
 ## گنجینهٔ دانش | دفترچهٔ شخصی مفاهیم کامپیوتر و ICDL
 
