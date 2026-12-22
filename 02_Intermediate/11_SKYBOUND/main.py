@@ -186,6 +186,22 @@ class Skybound:
         speed,
         color
     ):
+        support = next(
+            (
+                platform for platform in self.platforms
+                if 0 <= platform["y"] - (y + h) <= 30
+                and x + w > platform["x"]
+                and x < platform["x"] + platform["w"]
+            ),
+            None,
+        )
+        patrol_left = (
+            support["x"] if support else max(0, x - 100)
+        )
+        patrol_right = (
+            support["x"] + support["w"] - w
+            if support else min(self.level_width - w, x + 100)
+        )
         return {
             "x": x,
             "y": y,
@@ -193,6 +209,8 @@ class Skybound:
             "h": h,
             "speed": speed,
             "vx": speed,
+            "patrol_left": patrol_left,
+            "patrol_right": max(patrol_left, patrol_right),
             "vy": 0,
             "color": color,
             "alive": True
@@ -289,28 +307,12 @@ class Skybound:
             if not enemy["alive"]:
                 continue
             enemy["x"] += enemy["vx"] * dt
-            left_limit = enemy["x"] - 100
-            right_limit = enemy["x"] + 100
-
-            if (
-                enemy["x"] < 0
-                or enemy["x"] > self.level_width
-            ):
-                enemy["vx"] *= -1
-            for platform in self.platforms:
-                if (
-                    enemy["x"] + enemy["w"] > platform["x"]
-                    and
-                    enemy["x"] < platform["x"] + platform["w"]
-                    and
-                    enemy["y"] + enemy["h"] <= platform["y"] + 8
-                    and
-                    enemy["y"] + enemy["h"] >= platform["y"] - 5
-                ):
-                    if enemy["x"] < platform["x"]:
-                        enemy["vx"] = abs(enemy["vx"])
-                    elif enemy["x"] + enemy["w"] > platform["x"] + platform["w"]:
-                        enemy["vx"] = -abs(enemy["vx"])
+            if enemy["x"] <= enemy["patrol_left"]:
+                enemy["x"] = enemy["patrol_left"]
+                enemy["vx"] = abs(enemy["speed"])
+            elif enemy["x"] >= enemy["patrol_right"]:
+                enemy["x"] = enemy["patrol_right"]
+                enemy["vx"] = -abs(enemy["speed"])
             if self.overlap(p, enemy):
                 if p["vy"] > 100 and p["y"] + p["h"] - 10 < enemy["y"]:
                     enemy["alive"] = False
