@@ -3,6 +3,7 @@ from tkinter import ttk, messagebox, filedialog
 import sqlite3
 import csv
 import html
+import math
 import webbrowser
 from pathlib import Path
 from datetime import datetime
@@ -40,6 +41,15 @@ def parse_number(value, label, allow_zero=True):
 
     if not result.is_finite():
         raise ValueError(f"مقدار «{label}» معتبر نیست.")
+
+    # SQLite REAL columns store IEEE-754 floats; reject values that
+    # cannot be represented safely before they reach persistence.
+    try:
+        numeric_value = float(result)
+    except (OverflowError, ValueError):
+        raise ValueError(f"مقدار «{label}» بیش از حد بزرگ است.")
+    if not math.isfinite(numeric_value) or abs(result) > Decimal("1e100"):
+        raise ValueError(f"مقدار «{label}» بیش از حد بزرگ است.")
 
     if result < 0:
         raise ValueError(f"مقدار «{label}» نمی‌تواند منفی باشد.")
