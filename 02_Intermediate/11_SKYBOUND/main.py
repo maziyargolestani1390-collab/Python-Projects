@@ -940,6 +940,12 @@ class Skybound:
             max(1, int(1000 / FPS)),
             self.game_loop
         )
-root = tk.Tk()
-game = Skybound(root)
-root.mainloop()
+
+def main():
+    root = tk.Tk()
+    Skybound(root)
+    root.mainloop()
+
+
+if __name__ == "__main__":
+    main()
