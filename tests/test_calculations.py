@@ -1,5 +1,4 @@
 import importlib.util
-import math
 import unittest
 from pathlib import Path
 
@@ -21,6 +20,10 @@ calculator = load_module(
 costpro = load_module(
     "costpro",
     "02_Intermediate/08_COSTPRO_Industrial_Cost_Accounting/main.py",
+)
+skybound = load_module(
+    "skybound",
+    "02_Intermediate/11_SKYBOUND/main.py",
 )
 
 
@@ -104,6 +107,27 @@ class CostProTests(unittest.TestCase):
     def test_rejects_values_outside_storage_range(self):
         with self.assertRaises(ValueError):
             costpro.parse_number("1e400", "test value")
+
+
+class SkyboundTests(unittest.TestCase):
+    def test_enemies_reverse_at_platform_edges(self):
+        game = skybound.Skybound.__new__(skybound.Skybound)
+        game.level_width = 4200
+        game.player = {"x": 10000, "y": 10000, "w": 32, "h": 46, "vy": 0, "invincible": 0}
+        game.score = 0
+        game.particles = []
+        game.texts = []
+        game.create_level()
+
+        enemy = game.enemies[0]
+        self.assertEqual(enemy["patrol_left"], 0)
+        self.assertGreater(enemy["patrol_right"], enemy["x"])
+
+        game.update_enemies(2.0)
+
+        self.assertLessEqual(enemy["x"], enemy["patrol_right"])
+        self.assertGreaterEqual(enemy["x"], enemy["patrol_left"])
+        self.assertLess(enemy["vx"], 0)
 
 
 if __name__ == "__main__":
