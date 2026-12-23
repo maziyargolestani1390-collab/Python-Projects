@@ -10,6 +10,7 @@
   <p>
     <a href="https://github.com/maziyargolestani1390-collab/Python-Projects"><img src="https://img.shields.io/badge/GitHub-Repository-111827?style=for-the-badge&logo=github" alt="GitHub repository"></a>
     <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+">
+    <a href="https://github.com/maziyargolestani1390-collab/Python-Projects/actions/workflows/quality.yml"><img src="https://github.com/maziyargolestani1390-collab/Python-Projects/actions/workflows/quality.yml/badge.svg?branch=main" alt="Python quality checks"></a>
     <img src="https://img.shields.io/badge/Focus-Learning%20by%20Building-0891B2?style=for-the-badge" alt="Learning by building">
     <img src="https://img.shields.io/badge/Status-Evolving-7C3AED?style=for-the-badge" alt="Evolving">
   </p>
@@ -53,11 +54,11 @@ This repository is my hands-on Python workspace: a place to practice fundamental
 
 ### ⭐ Featured work
 
-- **Knowledge Vault** — a knowledge-management project.
-- **COSTPRO** — a practical cost-related application.
-- **SKYBOUND** — an application in the intermediate collection.
-- **NOVA Phonebook** — a beginner-friendly phonebook project.
-- **Tkinter Calculator** — a graphical calculator built with Python.
+- **[Knowledge Vault](02_Intermediate/07_Knowledge_Vault/)** — a desktop knowledge-management application with notes, search, themes and backup tools.
+- **[COSTPRO](02_Intermediate/08_COSTPRO_Industrial_Cost_Accounting/)** — a desktop application for job-order and process cost accounting.
+- **[SKYBOUND](02_Intermediate/11_SKYBOUND/)** — a 2D platform game built with Tkinter.
+- **[NOVA Phonebook](01_Beginner/06_NOVA_Phonebook/)** — a contact manager using Tkinter and SQLite.
+- **[Tkinter Calculator](01_Beginner/01_Tkinter_Calculator/)** — a graphical calculator with a restricted arithmetic expression parser.
 
 *Open each project folder for its implementation and available documentation.*
 
@@ -76,12 +77,12 @@ Then open the folder you want to explore and follow that project's README. Insta
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,html,css&theme=dark" alt="Python, Git, GitHub, VS Code, HTML and CSS" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,sqlite&theme=dark" alt="Python, Git, GitHub, VS Code and SQLite" />
 
 </div>
 
 <p align="center">
-  <sub>Technologies shown are areas represented in the repository or development workflow; individual projects may use different stacks.</sub>
+  <sub>Technologies shown are represented in the current projects or development workflow.</sub>
 </p>
 
 ## 📐 Project standards
@@ -104,7 +105,7 @@ Suggestions and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRI
 | [Contribution guide](CONTRIBUTING.md) | How to suggest and submit changes |
 | [Security policy](SECURITY.md) | Responsible security reporting |
 | [License](LICENSE) | Usage and distribution terms |
-| [Quality workflow](.github/workflows/quality.yml) | Automated Python syntax checks |
+| [Quality workflow](.github/workflows/quality.yml) | Python compilation and unit tests on Python 3.10–3.13 |
 
 ---
 
@@ -126,7 +127,7 @@ Suggestions and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRI
 - کد خوانا و ساختار پوشه‌بندی روشن
 - راهنمای اجرا و پیش‌نیازهای مشخص
 - استفاده از نام‌گذاری معنادار و اصول متداول Python
-- افزودن تست، مثال و تصویر در صورت نیاز
+- اجرای بررسی خودکار Syntax و تست‌های واحد در Python نسخه‌های 3.10 تا 3.13
 - نگهداری امن اطلاعات محرمانه و کلیدهای دسترسی
 
 ### ارتباط و مشارکت
