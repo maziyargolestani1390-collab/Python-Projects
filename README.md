@@ -102,6 +102,8 @@ Suggestions and constructive feedback are welcome. Read [CONTRIBUTING.md](CONTRI
 | Guide | Purpose |
 |---|---|
 | [Project template](docs/PROJECT_TEMPLATE.md) | A consistent starting point for new projects |
+| [GitHub profile README](docs/GITHUB_PROFILE_README.md) | A ready-to-use personal profile introduction | 
+| [Profile setup guide](docs/PROFILE_SETUP.md) | How to activate the username-matching profile repository |
 | [Contribution guide](CONTRIBUTING.md) | How to suggest and submit changes |
 | [Security policy](SECURITY.md) | Responsible security reporting |
 | [License](LICENSE) | Usage and distribution terms |
